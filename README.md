@@ -21,18 +21,18 @@ Para afastar este projeto de um CRUD genérico, foram implementadas práticas ar
 * **Front-end:** Bootstrap 5 (Interface responsiva) e CSS3
 
 ## Estrutura do Diretório
-
+```text
 gerenciador-estoque/
 ├── config/
-│   └── database.php      # Classe de conexão PDO com o banco de dados
+│   └── database.php       # Classe de conexão PDO com o banco de dados
 ├── src/
-│   ├── Produto.php       # Regras de negócio e persistência da entidade Produto
-│   └── Movimentacao.php  # Lógica de movimentações tratada sob transações SQL
+│   ├── Produto.php        # Regras de negócio e persistência da entidade Produto
+│   └── Movimentacao.php   # Lógica de movimentações tratada sob transações SQL
 ├── public/
-│   ├── css/              # Estilizações customizadas
-│   ├── index.php         # Painel de indicadores e alertas críticos
-│   ├── produtos.php      # Controle e cadastro de inventário
-│   ├── movimentar.php    # Interface de lançamentos de entrada e saída
-│   └── historico.php     # Relatório detalhado para auditoria do estoque
-├── database.sql          # Script de estrutura do banco de dados
-└── README.md             # Documentação do projeto
+│   ├── css/               # Estilizações customizadas
+│   ├── index.php          # Painel de indicadores e alertas críticos
+│   ├── produtos.php       # Controle e cadastro de inventário
+│   ├── movimentar.php     # Interface de lançamentos de entrada e saída
+│   └── historico.php      # Relatório detalhado para auditoria do estoque
+├── database.sql           # Script de estrutura do banco de dados
+└── README.md              # Documentação do projeto
