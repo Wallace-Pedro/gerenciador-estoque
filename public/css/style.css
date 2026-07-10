@@ -1,0 +1,15 @@
+.badge-critico {
+    background-color: #dc3545;
+    color: white;
+    padding: 0.4em 0.6em;
+    border-radius: 0.25rem;
+    font-weight: bold;
+}
+
+.card-dashboard {
+    transition: transform 0.2s;
+}
+
+.card-dashboard:hover {
+    transform: translateY(-5px);
+}
